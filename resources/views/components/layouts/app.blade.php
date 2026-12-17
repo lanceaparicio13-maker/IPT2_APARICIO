@@ -15,13 +15,26 @@
             <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-8">
                 <span class="text-lg font-semibold tracking-tight">Lending Demo</span>
 
-                <nav aria-label="Main navigation">
-                    <a href="{{ route('debtors.index') }}"
-                        @if (request()->routeIs('debtors.index')) aria-current="page" @endif
-                        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15 aria-[current=page]:bg-white/10">
-                        Debtors
-                    </a>
-                </nav>
+                
+<nav aria-label="Main navigation">
+
+    <a href="{{ route('debtors.index') }}"
+        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15">
+        Debtors
+    </a>
+
+    <a href="{{ route('loans.index') }}"
+        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15">
+        Loans
+    </a>
+
+    <a href="{{ route('reports.daily-collection') }}"
+        class="inline-flex rounded-lg px-4 py-2 text-sm font-semibold hover:bg-white/15">
+        Daily Collection
+    </a>
+
+</nav>
+
             </div>
         </header>
 
